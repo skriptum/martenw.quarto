@@ -18,6 +18,8 @@ pagetitle: Colophon
 
 This website is built on top of [Quarto](https://quarto.org), a modern system to create Websites, Articles, PDFs or Presentations from [Markdown](https://de.wikipedia.org/wiki/Markdown). The style is a customized version of the [Pressmark theme](https://mdwm.org/quarto-pressmark/), with colors inspired by the Financial Times. The complete code as well as content for the website can be found on [GitHub](https://github.com/skriptum/quarto_site).
 
-The serif font is [***Playfair Display***](https://github.com/clauseggers/Playfair) (including its Smallcaps version), paired with the beautiful [Josefin Sans](https://fonts.google.com/specimen/Josefin+Sans).
+The serif font is [***Playfair Display***](https://github.com/clauseggers/Playfair) (including its Smallcaps version), paired with the beautiful 
+<!-- [Josefin Sans](https://fonts.google.com/specimen/Josefin+Sans).-->
+[Newsreader](https://productiontype.com/font/newsreader)
 
 Some SEO tricks are taken from the must-read [Guide to Academic Websites by Hendrik Erz](https://www.hendrik-erz.de/resources#academic-website). 
