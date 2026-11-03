@@ -9,6 +9,7 @@ categories:
   - R
   - API
   - Technical-guide
+title-block-banner: true
 ---
 
 ![United Nations Satellite Communications Centre; by Michos Tzovaras 1992 ([Photo ID: UN7670766](https://dam.media.un.org))](UN7670766.jpg)
