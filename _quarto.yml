@@ -40,10 +40,8 @@ website:
         icon: linkedin
         aria-label: LinkedIn
     left: 
-      - text: "© 2021-2026 Marten Walk"
-    right:
-      - href: colophon.qmd
-        text: Colophon
+      - text: "© 2021-2026 <br> Marten Walk"
+    right: "Made with Quarto <br> <a href='https://martenw.com/colophon'>Colophon</a>"
 
 format:
   html:

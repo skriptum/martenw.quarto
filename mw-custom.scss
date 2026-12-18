@@ -141,6 +141,8 @@ $table-border-color: $highlight-color;
   // border-top: 1px solid $dark;
   font-family: $font-family-headings;
   font-size: $font-size-small;
+  height: 120px;
+  background-color: $dark;
 }
 
 // ----------------------------------------------------------------------------
@@ -283,7 +285,7 @@ nav:not(.toc-active)#TOC {
   .listing-title {
     font-family: $font-family-headings;
     padding-bottom: 0.5em;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     color: $font-color !important;
   }
   .listing-date {
@@ -305,12 +307,14 @@ nav:not(.toc-active)#TOC {
     color: $highlight-color;
   }
   .listing-title {
+    font-size: 1rem;
     margin-bottom: 0.5em;
   }
 
   .card-img {
     border-radius: 0px;
   }
+
 }
 
 .listing-description {
@@ -318,6 +322,22 @@ nav:not(.toc-active)#TOC {
   font-weight: 300;
   color: $font-color;
 }
+
+.listing-category {
+    font-family: $font-family-smallcaps;
+    transform: uppercase;
+    color: $highlight-color !important;
+    border: none !important;
+    padding: 0px !important;
+}
+
+.listing-category::after {
+  content: " · ";
+  }
+
+.listing-category:last-child::after {
+  content: "";
+  }
 
 .quarto-listing-container-default {
   margin-right: 0px !important;
@@ -534,7 +554,6 @@ details[open] > summary::before {
 // for the title block on the start page
 .title-block {
   background-color: $primary-color-shade;
-  font-size: 20px;
   border-radius: 3px;
 
   // rule when title-block and text-block in same div

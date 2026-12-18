@@ -6,9 +6,10 @@ execute:
   freeze: true
 toc-location: body
 categories:
-  - R
+  - UN
   - API
-  - Technical-guide
+  - Guide
+  - R
 title-block-banner: true
 ---
 

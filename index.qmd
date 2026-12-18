@@ -17,7 +17,7 @@ listing:
     filter-ui: false
     max-items: 3
     feed: false
-    fields: [image, date, title, description]  
+    fields: [image, date, title, description, categories]  
 toc: false
 format: 
   html:
@@ -78,7 +78,9 @@ As a Carlo-Schmid-Fellow, I contributed to policy work at the [***United Nations
 <!-- Projects -->
 :::{.content-block}
 
-## Some of my projects [***->***](projects/index.qmd)
+## Some of my Projects 
+
+From research and software development to open-source contributions. [***More ->***](projects/index.qmd)
 
 :::{#projects}
 :::

@@ -11,7 +11,7 @@ listing:
   page-size: 30
   feed: 
     title: marten walk
-  fields: [date, title, description, image]
+  fields: [date, title, description, image, categories]
 ---
 
 :::{.content-block}
